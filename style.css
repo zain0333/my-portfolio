@@ -1,0 +1,137 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+  line-height: 1.7;
+}
+
+header {
+  background: #111c32;
+  padding: 20px 8%;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  color: #38bdf8;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 22px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+section {
+  padding: 80px 10%;
+}
+
+.hero {
+  min-height: 450px;
+  display: flex;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin: 15px 0;
+}
+
+.hero h1 span {
+  color: #38bdf8;
+}
+
+.welcome {
+  color: #38bdf8;
+  letter-spacing: 2px;
+}
+
+.btn {
+  display: inline-block;
+  background: #0284c7;
+  color: white;
+  padding: 12px 25px;
+  margin: 20px 10px 0 0;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.outline {
+  background: transparent;
+  border: 1px solid #38bdf8;
+}
+
+section h2 {
+  color: #38bdf8;
+  margin-bottom: 25px;
+  font-size: 32px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.skills div, .project {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.project {
+  max-width: 450px;
+}
+
+.project a {
+  color: #38bdf8;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #111c32;
+}
+
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  section {
+    padding: 55px 7%;
+  }
+}
