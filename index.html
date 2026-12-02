@@ -1,23 +1,23 @@
-<<<<<<< HEAD
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta name="description"
-    content="M. Zain Ul Abideen - Web Developer Portfolio. Explore my skills, projects and web development services.">
+  <meta name="description" content="M. Zain Ul Abideen is a web developer creating modern, responsive and user-friendly websites.">
+
+  <meta name="theme-color" content="#080f1e">
 
   <title>M. Zain Ul Abideen | Web Developer</title>
 
   <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body>
 
-  <!-- Navigation -->
+  <!-- NAVIGATION -->
   <header class="header">
     <nav class="navbar">
 
@@ -25,8 +25,13 @@
         ZAIN<span>.</span>
       </a>
 
-      <button class="menu-toggle" id="menuToggle"
-        aria-label="Toggle navigation" aria-expanded="false">
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
         ☰
       </button>
 
@@ -36,20 +41,21 @@
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#services">Services</a></li>
-        <li><a href="#contact" class="nav-button">Hire Me</a></li>
+        <li><a href="#contact" class="nav-contact">Hire Me</a></li>
       </ul>
 
     </nav>
   </header>
 
+
   <main>
 
-    <!-- Home Section -->
+    <!-- HERO SECTION -->
     <section class="hero" id="home">
 
       <div class="hero-content">
 
-        <p class="eyebrow">
+        <p class="section-label">
           WELCOME TO MY PORTFOLIO
         </p>
 
@@ -60,33 +66,35 @@
         <h2>Web Developer</h2>
 
         <p class="hero-description">
-          I create modern, responsive and user-friendly
-          websites for businesses and individuals.
-          I enjoy turning creative ideas into functional
-          digital experiences.
+          I create modern, responsive and user-friendly websites
+          for businesses and individuals. I enjoy turning creative
+          ideas into functional digital experiences.
         </p>
 
         <div class="hero-buttons">
 
-          <a href="#projects" class="btn primary-btn">
+          <a href="#projects" class="btn">
             Explore My Work
           </a>
 
-          <a href="#contact" class="btn secondary-btn">
+          <a href="#contact" class="btn btn-outline">
             Contact Me
           </a>
 
         </div>
 
         <p class="availability">
-          ● Open to freelance opportunities
+          <span class="status-dot"></span>
+          Open to freelance opportunities
         </p>
 
       </div>
 
-      <div class="hero-card">
 
-        <div class="code-window">
+      <!-- DEVELOPER PROFILE CARD -->
+      <div class="code-card">
+
+        <div class="code-header">
 
           <div class="window-dots">
             <span></span>
@@ -94,41 +102,80 @@
             <span></span>
           </div>
 
-          <p class="code-line">&lt;developer&gt;</p>
-          <p class="code-line indent">Name: "Zain"</p>
-          <p class="code-line indent">Role: "Web Developer"</p>
-          <p class="code-line indent">Skills: ["HTML", "CSS"]</p>
-          <p class="code-line">&lt;/developer&gt;</p>
+          <p>developer.js</p>
 
+        </div>
+
+        <div class="code-content">
+
+          <p class="code-purple">const <span>developer</span> = {</p>
+
+          <p class="code-indent">
+            name: <span class="code-green">"Zain"</span>,
+          </p>
+
+          <p class="code-indent">
+            role: <span class="code-green">"Web Developer"</span>,
+          </p>
+
+          <p class="code-indent">skills: [</p>
+
+          <p class="code-indent code-green">
+            "HTML", "CSS",
+          </p>
+
+          <p class="code-indent code-green">
+            "Java", "Python"
+          </p>
+
+          <p class="code-indent">],</p>
+
+          <p class="code-purple">};</p>
+
+        </div>
+
+        <div class="code-footer">
+          <span class="status-dot"></span>
+          Available for new projects
         </div>
 
       </div>
 
     </section>
 
-    <!-- About Section -->
-    <section class="section about" id="about">
+
+    <!-- ABOUT SECTION -->
+    <section class="section about-section" id="about">
 
       <div class="section-heading">
-        <p class="eyebrow">GET TO KNOW ME</p>
+
+        <p class="section-label">GET TO KNOW ME</p>
+
         <h2>About <span>Me</span></h2>
+
+        <p>
+          I'm passionate about web development and creating
+          useful digital experiences.
+        </p>
+
       </div>
 
       <div class="about-content">
 
-        <div>
-          <h3>I'm passionate about web development.</h3>
+        <div class="about-text">
+
+          <h3>I'm an aspiring web developer.</h3>
 
           <p>
-            My name is M. Zain Ul Abideen. I am an aspiring
-            web developer interested in building attractive,
+            My name is M. Zain Ul Abideen. I am an aspiring web
+            developer interested in building attractive,
             functional and responsive websites.
           </p>
 
           <p>
-            I enjoy learning new technologies, improving
-            my programming skills and creating projects
-            that solve real-world problems.
+            I enjoy learning new technologies, improving my
+            programming skills and creating projects that
+            solve real-world problems.
           </p>
 
           <p>
@@ -136,82 +183,113 @@
             establish their presence online through
             professional websites.
           </p>
+
+          <a href="#contact" class="text-link">
+            Let's work together →
+          </a>
+
         </div>
 
-        <div class="about-box">
+        <div class="mission-card">
+
+          <div class="mission-icon">✦</div>
+
           <h3>My Mission</h3>
 
           <p>
-            To create useful and visually appealing
-            websites while continuously growing
-            as a developer.
+            To create useful and visually appealing websites
+            while continuously growing as a developer.
           </p>
+
         </div>
 
       </div>
 
     </section>
 
-    <!-- Skills Section -->
+
+    <!-- SKILLS SECTION -->
     <section class="section skills-section" id="skills">
 
       <div class="section-heading">
-        <p class="eyebrow">WHAT I KNOW</p>
+
+        <p class="section-label">WHAT I KNOW</p>
+
         <h2>My <span>Skills</span></h2>
+
+        <p>
+          Technologies and programming languages I use
+          to build and develop projects.
+        </p>
+
       </div>
 
-      <div class="skills-grid">
+      <div class="card-grid skills-grid">
 
-        <div class="skill-card">
+        <article class="card skill-card">
+          <div class="skill-icon">01</div>
           <h3>HTML</h3>
-          <p>Creating structured web pages.</p>
-        </div>
+          <p>Creating structured and meaningful web pages.</p>
+          <span class="skill-tag">Web Structure</span>
+        </article>
 
-        <div class="skill-card">
+        <article class="card skill-card">
+          <div class="skill-icon">02</div>
           <h3>CSS</h3>
-          <p>Designing attractive website layouts.</p>
-        </div>
+          <p>Designing attractive, responsive website layouts.</p>
+          <span class="skill-tag">Web Design</span>
+        </article>
 
-        <div class="skill-card">
+        <article class="card skill-card">
+          <div class="skill-icon">03</div>
           <h3>Java</h3>
-          <p>Programming and problem solving.</p>
-        </div>
+          <p>Programming, logical thinking and problem solving.</p>
+          <span class="skill-tag">Programming</span>
+        </article>
 
-        <div class="skill-card">
+        <article class="card skill-card">
+          <div class="skill-icon">04</div>
           <h3>Python</h3>
           <p>Programming and application development.</p>
-        </div>
+          <span class="skill-tag">Programming</span>
+        </article>
 
       </div>
 
     </section>
 
-    <!-- Projects Section -->
+
+    <!-- PROJECTS SECTION -->
     <section class="section projects-section" id="projects">
 
       <div class="section-heading">
-        <p class="eyebrow">MY DEVELOPMENT WORK</p>
-        <h2>My <span>Projects</span></h2>
+
+        <p class="section-label">MY DEVELOPMENT WORK</p>
+
+        <h2>Featured <span>Projects</span></h2>
 
         <p>
-          Here are some of my personal and demonstration projects.
+          A selection of my personal and demonstration
+          website projects.
         </p>
+
       </div>
 
-      <div class="projects-grid">
+      <div class="card-grid projects-grid">
 
-        <!-- Sports Website -->
-        <article class="project-card">
+        <article class="card project-card">
 
           <div class="project-visual sports-visual">
             <span>SPORTS WEBSITE</span>
+            <div class="project-visual-title">SPORTS.</div>
+            <p>News • Teams • Updates</p>
           </div>
 
           <div class="project-info">
 
-            <p class="project-type">
+            <div class="project-category">
               PERSONAL PRACTICE PROJECT
-            </p>
+            </div>
 
             <h3>Sports Website</h3>
 
@@ -221,26 +299,30 @@
               web development skills.
             </p>
 
-            <p class="project-link">
-              Personal Practice Project
-            </p>
+            <div class="project-tech">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
 
           </div>
 
         </article>
 
-        <!-- Business Demo -->
-        <article class="project-card">
+
+        <article class="card project-card">
 
           <div class="project-visual business-visual">
             <span>BUSINESS WEBSITE</span>
+            <div class="project-visual-title">YOUR BRAND.</div>
+            <p>Modern • Professional • Responsive</p>
           </div>
 
           <div class="project-info">
 
-            <p class="project-type">
-              DEMONSTRATION PROJECT
-            </p>
+            <div class="project-category">
+              DEMONSTRATION CONCEPT
+            </div>
 
             <h3>Business Website Concept</h3>
 
@@ -250,9 +332,11 @@
               services and contact information.
             </p>
 
-            <p class="project-link">
-              Demo Concept
-            </p>
+            <div class="project-tech">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
 
           </div>
 
@@ -262,444 +346,232 @@
 
     </section>
 
-    <!-- Services Section -->
+
+    <!-- SERVICES SECTION -->
     <section class="section services-section" id="services">
 
       <div class="section-heading">
-        <p class="eyebrow">HOW I CAN HELP</p>
+
+        <p class="section-label">HOW I CAN HELP</p>
+
         <h2>My <span>Services</span></h2>
+
+        <p>
+          Website solutions designed to help individuals
+          and businesses build their online presence.
+        </p>
+
       </div>
 
-      <div class="services-grid">
+      <div class="card-grid services-grid">
 
-        <div class="service-card">
+        <article class="card service-card">
+          <div class="service-icon">⌘</div>
           <h3>Business Websites</h3>
           <p>
             Professional websites for small businesses
             and individuals.
           </p>
-        </div>
+        </article>
 
-        <div class="service-card">
+        <article class="card service-card">
+          <div class="service-icon">◈</div>
           <h3>Landing Pages</h3>
           <p>
             Attractive landing pages for products,
             services and businesses.
           </p>
-        </div>
+        </article>
 
-        <div class="service-card">
+        <article class="card service-card">
+          <div class="service-icon">▣</div>
           <h3>Responsive Websites</h3>
           <p>
             Website layouts designed for desktop,
             tablet and mobile screens.
           </p>
-        </div>
-
-      </div>
-
-    </section>
-
-    <!-- Contact Section -->
-    <section class="section contact-section" id="contact">
-
-      <div class="section-heading">
-
-        <p class="eyebrow">LET'S CONNECT</p>
-
-        <h2>
-          Have a Project in <span>Mind?</span>
-        </h2>
-
-        <p>
-          Have an idea for a website?
-          Let's discuss how I can help you.
-        </p>
-
-      </div>
-
-      <div class="contact-buttons">
-
-        <a href="https://mail.google.com/mail/?view=cm&to=zain03337631969@gmail.com"
-          class="btn primary-btn" target="_blank">
-        Send Me an Email
-        </a>
-
-      </div>
-
-      <p class="contact-name">
-        M. Zain Ul Abideen
-      </p>
-
-    </section>
-
-  </main>
-
-  <!-- Footer -->
-  <footer class="footer">
-
-    <p>
-      © 2026 M. Zain Ul Abideen. All Rights Reserved.
-    </p>
-
-    <a href="#home">Back to Top ↑</a>
-
-  </footer>
-
-  <script src="script.js"></script>
-
-</body>
-</html>
-=======
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <meta name="description"
-    content="M. Zain Ul Abideen - Web Developer Portfolio. Explore my skills, projects and web development services.">
-
-  <title>M. Zain Ul Abideen | Web Developer</title>
-
-  <link rel="stylesheet" href="style.css">
-
-</head>
-
-<body>
-
-  <!-- Navigation -->
-  <header class="header">
-    <nav class="navbar">
-
-      <a href="#home" class="logo">
-        ZAIN<span>.</span>
-      </a>
-
-      <button class="menu-toggle" id="menuToggle"
-        aria-label="Toggle navigation" aria-expanded="false">
-        ☰
-      </button>
-
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#contact" class="nav-button">Hire Me</a></li>
-      </ul>
-
-    </nav>
-  </header>
-
-  <main>
-
-    <!-- Home Section -->
-    <section class="hero" id="home">
-
-      <div class="hero-content">
-
-        <p class="eyebrow">
-          WELCOME TO MY PORTFOLIO
-        </p>
-
-        <h1>
-          Hi, I'm <span>M. Zain Ul Abideen</span>
-        </h1>
-
-        <h2>Web Developer</h2>
-
-        <p class="hero-description">
-          I create modern, responsive and user-friendly
-          websites for businesses and individuals.
-          I enjoy turning creative ideas into functional
-          digital experiences.
-        </p>
-
-        <div class="hero-buttons">
-
-          <a href="#projects" class="btn primary-btn">
-            Explore My Work
-          </a>
-
-          <a href="#contact" class="btn secondary-btn">
-            Contact Me
-          </a>
-
-        </div>
-
-        <p class="availability">
-          ● Open to freelance opportunities
-        </p>
-
-      </div>
-
-      <div class="hero-card">
-
-        <div class="code-window">
-
-          <div class="window-dots">
-            <span></span>
-            <span></span>
-            <span></span>
-          </div>
-
-          <p class="code-line">&lt;developer&gt;</p>
-          <p class="code-line indent">Name: "Zain"</p>
-          <p class="code-line indent">Role: "Web Developer"</p>
-          <p class="code-line indent">Skills: ["HTML", "CSS"]</p>
-          <p class="code-line">&lt;/developer&gt;</p>
-
-        </div>
-
-      </div>
-
-    </section>
-
-    <!-- About Section -->
-    <section class="section about" id="about">
-
-      <div class="section-heading">
-        <p class="eyebrow">GET TO KNOW ME</p>
-        <h2>About <span>Me</span></h2>
-      </div>
-
-      <div class="about-content">
-
-        <div>
-          <h3>I'm passionate about web development.</h3>
-
-          <p>
-            My name is M. Zain Ul Abideen. I am an aspiring
-            web developer interested in building attractive,
-            functional and responsive websites.
-          </p>
-
-          <p>
-            I enjoy learning new technologies, improving
-            my programming skills and creating projects
-            that solve real-world problems.
-          </p>
-
-          <p>
-            My goal is to help businesses and individuals
-            establish their presence online through
-            professional websites.
-          </p>
-        </div>
-
-        <div class="about-box">
-          <h3>My Mission</h3>
-
-          <p>
-            To create useful and visually appealing
-            websites while continuously growing
-            as a developer.
-          </p>
-        </div>
-
-      </div>
-
-    </section>
-
-    <!-- Skills Section -->
-    <section class="section skills-section" id="skills">
-
-      <div class="section-heading">
-        <p class="eyebrow">WHAT I KNOW</p>
-        <h2>My <span>Skills</span></h2>
-      </div>
-
-      <div class="skills-grid">
-
-        <div class="skill-card">
-          <h3>HTML</h3>
-          <p>Creating structured web pages.</p>
-        </div>
-
-        <div class="skill-card">
-          <h3>CSS</h3>
-          <p>Designing attractive website layouts.</p>
-        </div>
-
-        <div class="skill-card">
-          <h3>Java</h3>
-          <p>Programming and problem solving.</p>
-        </div>
-
-        <div class="skill-card">
-          <h3>Python</h3>
-          <p>Programming and application development.</p>
-        </div>
-
-      </div>
-
-    </section>
-
-    <!-- Projects Section -->
-    <section class="section projects-section" id="projects">
-
-      <div class="section-heading">
-        <p class="eyebrow">MY DEVELOPMENT WORK</p>
-        <h2>My <span>Projects</span></h2>
-
-        <p>
-          Here are some of my personal and demonstration projects.
-        </p>
-      </div>
-
-      <div class="projects-grid">
-
-        <!-- Sports Website -->
-        <article class="project-card">
-
-          <div class="project-visual sports-visual">
-            <span>SPORTS WEBSITE</span>
-          </div>
-
-          <div class="project-info">
-
-            <p class="project-type">
-              PERSONAL PRACTICE PROJECT
-            </p>
-
-            <h3>Sports Website</h3>
-
-            <p>
-              A personal website project developed to
-              practice website structure, design and
-              web development skills.
-            </p>
-
-            <p class="project-link">
-              Personal Practice Project
-            </p>
-
-          </div>
-
-        </article>
-
-        <!-- Business Demo -->
-        <article class="project-card">
-
-          <div class="project-visual business-visual">
-            <span>BUSINESS WEBSITE</span>
-          </div>
-
-          <div class="project-info">
-
-            <p class="project-type">
-              DEMONSTRATION PROJECT
-            </p>
-
-            <h3>Business Website Concept</h3>
-
-            <p>
-              A demonstration concept showing how a
-              professional business website can present
-              services and contact information.
-            </p>
-
-            <p class="project-link">
-              Demo Concept
-            </p>
-
-          </div>
-
         </article>
 
       </div>
 
     </section>
 
-    <!-- Services Section -->
-    <section class="section services-section" id="services">
 
-      <div class="section-heading">
-        <p class="eyebrow">HOW I CAN HELP</p>
-        <h2>My <span>Services</span></h2>
-      </div>
-
-      <div class="services-grid">
-
-        <div class="service-card">
-          <h3>Business Websites</h3>
-          <p>
-            Professional websites for small businesses
-            and individuals.
-          </p>
-        </div>
-
-        <div class="service-card">
-          <h3>Landing Pages</h3>
-          <p>
-            Attractive landing pages for products,
-            services and businesses.
-          </p>
-        </div>
-
-        <div class="service-card">
-          <h3>Responsive Websites</h3>
-          <p>
-            Website layouts designed for desktop,
-            tablet and mobile screens.
-          </p>
-        </div>
-
-      </div>
-
-    </section>
-
-    <!-- Contact Section -->
+    <!-- CONTACT SECTION -->
     <section class="section contact-section" id="contact">
 
       <div class="section-heading">
 
-        <p class="eyebrow">LET'S CONNECT</p>
+        <p class="section-label">LET'S CONNECT</p>
 
-        <h2>
-          Have a Project in <span>Mind?</span>
-        </h2>
+        <h2>Have a Project <span>in Mind?</span></h2>
 
         <p>
-          Have an idea for a website?
-          Let's discuss how I can help you.
+          Have an idea for a website? Tell me about it.
+          Let's discuss how I can help.
         </p>
 
       </div>
 
-      <div class="contact-buttons">
+      <div class="contact-container">
 
-        <a href="https://mail.google.com/mail/?view=cm&to=zain03337631969@gmail.com"
-          class="btn primary-btn" target="_blank">
-        Send Me an Email
-        </a>
+        <!-- CONTACT INFORMATION -->
+        <div class="contact-info">
+
+          <h3>Let's Talk</h3>
+
+          <p>
+            I'm interested in new opportunities and
+            creative website projects.
+          </p>
+
+          <div class="contact-detail">
+
+            <span class="contact-icon">✉</span>
+
+            <div>
+              <h4>Email Me</h4>
+
+              <a href="mailto:zain03337631969@gmail.com">
+                zain03337631969@gmail.com
+              </a>
+            </div>
+
+          </div>
+
+          <div class="contact-detail">
+
+            <span class="contact-icon">◉</span>
+
+            <div>
+              <h4>Availability</h4>
+              <p>Open to freelance opportunities</p>
+            </div>
+
+          </div>
+
+          <a
+            href="https://wa.me/923337631969"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn whatsapp-btn"
+          >
+            Contact Me on WhatsApp
+          </a>
+
+          <p class="contact-note">
+            Please verify your WhatsApp number before publishing.
+          </p>
+
+        </div>
+
+
+        <!-- EMAILJS CONTACT FORM -->
+        <form class="contact-form" id="contactForm">
+
+          <div class="form-row">
+
+            <div class="form-group">
+              <label for="name">Your Name</label>
+
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                autocomplete="name"
+                maxlength="80"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="email">Your Email</label>
+
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                autocomplete="email"
+                maxlength="120"
+                required
+              >
+            </div>
+
+          </div>
+
+          <div class="form-group">
+
+            <label for="subject">Subject</label>
+
+            <input
+              type="text"
+              id="subject"
+              name="subject"
+              placeholder="What is your project about?"
+              maxlength="120"
+              required
+            >
+
+          </div>
+
+          <div class="form-group">
+
+            <label for="message">Your Message</label>
+
+            <textarea
+              id="message"
+              name="message"
+              rows="6"
+              placeholder="Tell me about your project..."
+              maxlength="3000"
+              required
+            ></textarea>
+
+          </div>
+
+          <button type="submit" class="btn submit-btn">
+            Send Message →
+          </button>
+
+          <p class="form-note" id="formStatus" aria-live="polite">
+            Your message will be sent directly through this form.
+          </p>
+
+        </form>
 
       </div>
-
-      <p class="contact-name">
-        M. Zain Ul Abideen
-      </p>
 
     </section>
 
   </main>
 
-  <!-- Footer -->
+
+  <!-- FOOTER -->
   <footer class="footer">
 
+    <a href="#home" class="footer-logo">
+      ZAIN<span>.</span>
+    </a>
+
     <p>
-      © 2026 M. Zain Ul Abideen. All Rights Reserved.
+      © <span id="currentYear">2026</span>
+      M. Zain Ul Abideen. All Rights Reserved.
     </p>
 
-    <a href="#home">Back to Top ↑</a>
+    <a href="#home" class="back-to-top">
+      Back to Top ↑
+    </a>
 
   </footer>
 
+
+  <!-- EMAILJS LIBRARY -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <!-- YOUR JAVASCRIPT FILE -->
   <script src="script.js"></script>
 
 </body>
 </html>
->>>>>>> 63c4ac5d94c60f031c0664c28609aa412ff0acc3
